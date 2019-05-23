@@ -1,0 +1,2 @@
+# i Antenna Track System
+iAts is a antenna automatic tracking system for UAV,it's use telemetry data to positioning the UAV and calculate azimuth between aircraft and home,then use servo move the antenna pointing to aircraft.
